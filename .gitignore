@@ -1,0 +1,19 @@
+# Build output
+/bin/
+
+# SQLite DB file
+inventory.db
+
+# Libraries (optionally keep them out of VCS; you can remove this if you want jars tracked)
+/lib/*.jar
+
+# IDE files
+/.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java class files
+*.class
